@@ -4,6 +4,7 @@ import { Canvas } from '@react-three/fiber'
 import logo from './assets/logo.png'
 import About from './components/About.jsx'
 import Contributors from './components/Contributors.jsx'
+import Radio from './components/Radio.jsx'
 
 const Experience = lazy(()=> import('./Visualizer.jsx'))
 
@@ -14,6 +15,7 @@ export default function App ()
 
     return <>
     <div className="container">
+        <Radio/>
         <Canvas
                 gl={ { antialias: true}}
                 style={{ position: 'relative', zIndex: 1 }} 

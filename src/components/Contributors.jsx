@@ -1,7 +1,6 @@
 import '../style.css'
 import sanityImg from '../assets/images/sanity.png'
 import gencive5Img from '../assets/images/gencives.png'
-import rwImg from '../assets/images/rw.png'
 import {useState} from 'react'
 
 export default function Contributors() {
