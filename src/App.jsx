@@ -15,11 +15,10 @@ export default function App ()
 
     return <>
     <div className="container">
+        
         <Radio/>
-        <Canvas
-                gl={ { antialias: true}}
-                style={{ position: 'relative', zIndex: 1 }} 
-            >
+
+        <Canvas gl={{ antialias: true}}>
             <Suspense fallback={null}>
             <Experience/>
             </Suspense>
@@ -44,8 +43,6 @@ export default function App ()
         <div className="modal-overlay" onClick={() => setPanel(null)}>
         <div className="modal-content" onClick={() => setPanel(null)}>
         <About/>   
-        <button onClick={() => setPanel('contributors')}>See contributors →</button>
-        <button onClick={() => setPanel(null)}>← Back to radio</button>
         </div>
         </div>
         )}
@@ -54,11 +51,7 @@ export default function App ()
         {panel === 'contributors' && (
         <div className="modal-overlay" onClick={() => setPanel(null)}>
         <div className="modal-content" onClick={e => e.stopPropagation()}>
-            <Contributors/>
-
-        <button onClick={() => setPanel('about')}>See about →</button>
-        <button onClick={() => setPanel(null)}>← Back to radio</button>
-        
+        <Contributors/>
         </div>
         </div>
         )}
