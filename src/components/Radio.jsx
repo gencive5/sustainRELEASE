@@ -2,7 +2,7 @@ import "../style.css";
 
 const Radio = () => {
 
-    const streamUrl = "http://radio.sustainrelease.fr:8000/radio.mp3";
+    const streamUrl = "https://radio.sustainrelease.fr:8000/radio.mp3";
 
 return (
 
